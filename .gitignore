@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+dist/
+.vercel/
+.superpowers/
+.env*
+!.env.example
+
+
+*.tsbuildinfo
